@@ -1,0 +1,30 @@
+{
+  "generatedAt": "2026-05-28T06:00:47.595Z",
+  "durationMs": 41,
+  "filesScanned": 361,
+  "rules": [
+    {
+      "id": "outreach",
+      "term": "Outreach",
+      "replacement": "Automationen",
+      "reason": "Verbotene Bezeichnung. Sidebar-Modul heisst seit v0.681 Automationen."
+    },
+    {
+      "id": "call-intelligence",
+      "term": "Call Intelligence",
+      "replacement": "Call-Coach",
+      "reason": "Verbotene Bezeichnung. Modul heisst seit v0.681 Call-Coach."
+    }
+  ],
+  "counts": {
+    "total": 0,
+    "errors": 0,
+    "warnings": 0,
+    "byRule": {
+      "outreach": 0,
+      "call-intelligence": 0
+    },
+    "byFile": {}
+  },
+  "findings": []
+}

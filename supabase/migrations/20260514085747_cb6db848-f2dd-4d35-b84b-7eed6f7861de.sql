@@ -1,0 +1,4 @@
+INSERT INTO public.app_versions (version, summary, released_at) VALUES ('0.574', 'Calendly Webhook-Registrierung gehärtet', now()) ON CONFLICT (version) DO NOTHING;
+INSERT INTO public.changelog_entries (version_id, category, title, description, position)
+SELECT v.id, 'fix'::changelog_category, 'Calendly Webhook-Registrierung gehärtet', 'Die Callback-URL wird jetzt serverseitig aus dem vertrauenswürdigen Origin erzeugt und von Whitespace befreit. Damit schlägt die Registrierung nicht mehr mit "Invalid url / callback_url" fehl, falls APP_ORIGIN/SITE_URL Leerzeichen enthält.', 1
+FROM public.app_versions v WHERE v.version = '0.574';

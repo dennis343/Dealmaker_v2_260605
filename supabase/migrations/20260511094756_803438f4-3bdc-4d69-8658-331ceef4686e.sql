@@ -1,0 +1,4 @@
+insert into public.app_versions (version, released_at, summary) values ('0.437', now(), 'Anrufe werden beim Klick auf „Anrufen" automatisch in der Anrufhistorie protokolliert.') on conflict (version) do nothing;
+insert into public.changelog_entries (version_id, title, description, category, position)
+select id, 'Automatisches Protokollieren von Anrufen', 'Sobald ein Lead über die „Anrufen"-Aktion via Placetel/Sipgate/Twilio angerufen wird, entsteht sofort ein Eintrag in der Anrufhistorie. Die Live-Call-Intelligence aktualisiert diesen Eintrag nach Ende des Gesprächs mit Dauer, Sentiment und KI-Zusammenfassung. Außerdem werden caseId/contactId nun korrekt an den Anruf-Button übergeben, damit Auswertungen den richtigen Lead treffen.', 'fix', 0
+from public.app_versions where version='0.437';

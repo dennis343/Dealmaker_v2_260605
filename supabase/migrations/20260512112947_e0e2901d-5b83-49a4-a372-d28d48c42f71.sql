@@ -1,0 +1,1 @@
+ALTER TYPE public.addon_key ADD VALUE IF NOT EXISTS 'call_intelligence';

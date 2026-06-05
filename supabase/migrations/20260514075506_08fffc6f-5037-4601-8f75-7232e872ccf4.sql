@@ -1,0 +1,1 @@
+revoke execute on function public.handle_new_org_score_scales() from public, anon, authenticated;

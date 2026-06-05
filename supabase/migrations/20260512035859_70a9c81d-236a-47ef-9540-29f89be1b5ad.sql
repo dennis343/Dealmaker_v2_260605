@@ -1,0 +1,1 @@
+GRANT EXECUTE ON FUNCTION public.refresh_module_status(uuid) TO authenticated;

@@ -1,0 +1,1 @@
+REVOKE SELECT (smtp_host, smtp_port, smtp_username, smtp_password_encrypted, smtp_from_email, smtp_use_tls, trial_card_holder, trial_card_brand, trial_card_last4, trial_card_exp) ON public.organizations FROM anon, authenticated;

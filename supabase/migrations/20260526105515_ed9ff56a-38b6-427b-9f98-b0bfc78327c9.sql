@@ -1,0 +1,1 @@
+REVOKE EXECUTE ON FUNCTION public.sync_telephony_capabilities() FROM anon, authenticated, public;

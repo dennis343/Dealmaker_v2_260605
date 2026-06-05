@@ -1,0 +1,1 @@
+INSERT INTO app_versions (version, released_at, summary) VALUES ('0.431', now(), 'Persönlich-Bereich: alle Reiter unter Mein Profil');

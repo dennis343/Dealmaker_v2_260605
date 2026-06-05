@@ -1,0 +1,56 @@
+project_id = "jwdzczrspyswvbcoqcam"
+
+[functions.transcribe-recording]
+verify_jwt = false
+
+[functions.summarize-call]
+verify_jwt = false
+
+[functions.coach-call]
+verify_jwt = false
+
+[functions.record-and-transcribe]
+verify_jwt = true
+
+[functions.pull-telephony-recording]
+verify_jwt = false
+
+[functions.live-call-intelligence]
+verify_jwt = true
+
+[functions.summarize-live-call]
+verify_jwt = true
+
+[functions.test-mail-connection]
+verify_jwt = true
+
+[functions.sync-mailbox]
+verify_jwt = true
+
+[functions.twilio-twiml]
+verify_jwt = false
+
+[functions.twilio-media-stream]
+verify_jwt = false
+
+[functions.twilio-status]
+verify_jwt = false
+
+[functions.finalize-call-session]
+verify_jwt = false
+
+[functions.script-coach-tip]
+verify_jwt = true
+
+[functions.script-suggest-from-calls]
+verify_jwt = true
+
+[functions.parse-contact-text]
+verify_jwt = true
+
+
+[functions.parse-script-text]
+verify_jwt = true
+
+[functions.analyze-screen-frame]
+verify_jwt = true

@@ -1,0 +1,1 @@
+REVOKE EXECUTE ON FUNCTION public.is_team_lead_for(uuid, uuid) FROM PUBLIC, anon, authenticated;

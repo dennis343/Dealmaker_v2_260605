@@ -1,0 +1,1 @@
+REVOKE EXECUTE ON FUNCTION public.trg_deal_emit_lead_created() FROM PUBLIC, anon, authenticated;

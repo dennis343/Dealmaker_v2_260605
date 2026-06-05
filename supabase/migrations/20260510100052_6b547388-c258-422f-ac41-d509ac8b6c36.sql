@@ -1,0 +1,2 @@
+REVOKE ALL ON FUNCTION public.complete_device_pairing(text, text, text, text, text, text, text) FROM PUBLIC, anon;
+GRANT EXECUTE ON FUNCTION public.complete_device_pairing(text, text, text, text, text, text, text) TO authenticated, service_role;
